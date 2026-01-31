@@ -6,4 +6,6 @@ Created Entities - Done
 
 Updated README - Done
 
-Started with Rule 1 in the recommendation Engine - Ongoing
+Started with Rule 1 in the recommendation Engine - Done
+
+Testing match scenarios with 10 successful rules - Done
