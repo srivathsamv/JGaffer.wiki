@@ -9,3 +9,5 @@ Updated README - Done
 Started with Rule 1 in the recommendation Engine - Done
 
 Testing match scenarios with 10 successful rules - Done
+
+Fix Testing bug - Incomplete
