@@ -1,15 +1,23 @@
 Welcome to the java-tactical-recommendation-engine wiki!
 
-Created Project Structure - Done
+## Version 1
 
-Created Entities - Done
+### This version is to implement the basic project structure, domains and basic functioning of the recommendation engine and the tasks related to it.
 
-Updated README - Done
+- Created Project Structure - Done
+- Created Entities - Done
+- Updated README - Done
+- Started with Rule 1 in the recommendation Engine - Done
+- Testing match scenarios with 10 successful rules - Done
+- Revise rules properly and robustly - Done
+- Fix Testing bug - Done
 
-Started with Rule 1 in the recommendation Engine - Done
+## Version 2
 
-Testing match scenarios with 10 successful rules - Done
+### This version is to step up the project to the next level by installing a data pipeline and an api to enable user interaction with the project.
 
-Revise rules properly and robustly - Incomplete
-
-Fix Testing bug - Incomplete
+- Configure data scheme and sheet - In Progress
+- Collect Data - Not Completed
+- Design API endpoints - Not Completed
+- Design API Module - Not Completed
+- Implement API contract - Not Completed
