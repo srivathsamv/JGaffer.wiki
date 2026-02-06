@@ -2,7 +2,7 @@ Welcome to the java-tactical-recommendation-engine wiki!
 
 ## Version 1
 
-### This version is to implement the basic project structure, domains and basic functioning of the recommendation engine and the tasks related to it.
+This version is to implement the basic project structure, domains and basic functioning of the recommendation engine and the tasks related to it.
 
 - Created Project Structure - Done
 - Created Entities - Done
@@ -14,7 +14,7 @@ Welcome to the java-tactical-recommendation-engine wiki!
 
 ## Version 2
 
-### This version is to step up the project to the next level by installing a data pipeline and an api to enable user interaction with the project.
+This version is to step up the project to the next level by installing a data pipeline and an api to enable user interaction with the project.
 
 - Configure data scheme and sheet - In Progress
 - Collect Data - Not Completed
