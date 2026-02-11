@@ -17,7 +17,8 @@ This version is to implement the basic project structure, domains and basic func
 This version is to step up the project to the next level by installing a data pipeline and an api to enable user interaction with the project.
 
 - Configure data scheme and sheet - Done
-- Collect Data - Not Completed
+- Collect Data - Done
+- Create demo UI - Done
 - Design API endpoints - Not Completed
 - Design API Module - Not Completed
 - Implement API contract - Not Completed
